@@ -1,0 +1,13 @@
+# Database Drivers & SQL Tooling
+psycopg2-binary>=2.9.9
+SQLAlchemy>=2.0.25
+ipython-sql>=0.5.0
+
+# Data Manipulation & Validation
+pandas>=2.1.4
+numpy>=1.26.2
+
+# Visualization & Reporting Support
+matplotlib>=3.8.2
+seaborn>=0.13.1
+openpyxl>=3.1.2
